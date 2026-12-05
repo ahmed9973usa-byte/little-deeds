@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-05T12:47:08-05:00",
+  "timezone": "America/New_York",
+  "account": "@little_deeds_kids.studio",
+  "repo": "ahmed9973usa-byte/little-deeds",
+  "window": "publish_at from 3 days ago to 7 days ahead",
+  "entries": [
+    {
+      "episode_id": "test-dryrun",
+      "publish_at": "2026-11-20T11:00:00-05:00",
+      "video_url": "https://github.com/ahmed9973usa-byte/little-deeds/releases/download/reel-test-dryrun/video.mp4",
+      "cover_url": "https://github.com/ahmed9973usa-byte/little-deeds/releases/download/reel-test-dryrun/cover.jpg",
+      "caption": "TEST entry: do not post\n\nEnd-to-end test of the Reels feed.\nToday's little deed: Ignore entries marked test.\n\n#kidsstories #goodmanners #kindness #learning #familytime",
+      "youtube_url": "https://youtu.be/TEST",
+      "test": true
+    }
+  ]
+}
