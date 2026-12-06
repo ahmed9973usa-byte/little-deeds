@@ -1,9 +1,26 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T12:47:32-05:00",
+  "updated_at": "2026-12-05T20:00:03-05:00",
   "timezone": "America/New_York",
   "account": "@little_deeds_kids.studio",
   "repo": "ahmed9973usa-byte/little-deeds",
   "window": "publish_at from 3 days ago to 7 days ahead",
-  "entries": []
+  "entries": [
+    {
+      "episode_id": "2026-12-06-saying-thank-you",
+      "publish_at": "2026-12-06T11:00:00-05:00",
+      "video_url": "https://github.com/ahmed9973usa-byte/little-deeds/releases/download/reel-2026-12-06-saying-thank-you/video.mp4",
+      "cover_url": "https://github.com/ahmed9973usa-byte/little-deeds/releases/download/reel-2026-12-06-saying-thank-you/cover.jpg",
+      "caption": "Leo and Mia at the Market 🍊 Saying Thank You When Someone Helps\n\nAt the market, Mia's oranges roll out of her bag and her big brother Leo helps her pick them up.\nToday's little deed: Today, say thank you whenever someone helps you, big or small!\n\n#kidsstories #goodmanners #kindness #learning #familytime",
+      "youtube_url": "https://youtu.be/DABrm3_CPDg"
+    },
+    {
+      "episode_id": "2026-12-08-waiting-for-your-turn",
+      "publish_at": "2026-12-06T16:00:00-05:00",
+      "video_url": "https://github.com/ahmed9973usa-byte/little-deeds/releases/download/reel-2026-12-08-waiting-for-your-turn/video.mp4",
+      "cover_url": "https://github.com/ahmed9973usa-byte/little-deeds/releases/download/reel-2026-12-08-waiting-for-your-turn/cover.jpg",
+      "caption": "Leo and Mia Wait Their Turn 🛝 Taking Turns at School\n\nAt school recess, Mia wants to go down the slide right away, but she takes a deep breath and waits for her turn.\nToday's little deed: Today, wait patiently for your turn and say, \"Your turn!\" to a friend!\n\n#kidsstories #goodmanners #kindness #learning #familytime",
+      "youtube_url": "https://youtu.be/k3XWt4vVTFE"
+    }
+  ]
 }
